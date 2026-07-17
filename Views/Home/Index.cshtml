@@ -1,0 +1,51 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<div> 
+    <div>
+        <h1 class="display-5 fw-bold">Student Records Management System</h1>
+        <p class="col-md-8 fs-5">
+            A simple  application for managing student records —
+            add, search, edit, and remove students, backed by a real database.
+        </p>
+        <p class="fs-5">
+            Currently tracking <strong>@ViewData["StudentCount"]</strong> student record(s).
+        </p>
+        <a class="btn btn-primary btn-lg me-2" asp-controller="Students" asp-action="Index">
+            <i class="bi bi-people-fill"></i> View Students
+        </a>
+        <a class="btn btn-outline-secondary btn-lg" asp-controller="Students" asp-action="Create">
+            <i class="bi bi-person-plus-fill"></i> Add a Student
+        </a>
+        </div>
+            
+
+</div>
+
+<div class="row">
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Full CRUD</h5>
+                <p class="card-text">Create, view, edit, and delete student records, all backed by Entity Framework Core and SQLite.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Validated Data</h5>
+                <p class="card-text">Server-side validation ensures required fields, valid emails, and correctly formatted phone numbers.</p>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4 mb-3">
+        <div class="card h-100">
+            <div class="card-body">
+                <h5 class="card-title">Search</h5>
+                <p class="card-text">Quickly find a student by name, student number, or course from the student list.</p>
+            </div>
+        </div>
+    </div>
+</div>
